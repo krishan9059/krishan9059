@@ -1,13 +1,31 @@
 <div align="center">
 
+<table>
+<tr>
+<td width="65%" valign="middle">
+
 <h1>👋 Hey, I'm Krishan Kumar</h1>
 
-<h3>🤖 AI/ML Developer • 🐍 Python Developer • 🌐 Full-Stack Developer</h3>
+<h3>🤖 AI/ML Developer • Full-Stack Developer • AI Research Enthusiast</h3>
 
 <p>
-  Building practical AI applications, exploring machine learning,
-  and turning ideas into deployable projects.
+Building intelligent systems, exploring machine learning,
+and turning ideas into real-world applications.
 </p>
+
+</td>
+
+<td width="35%" align="center" valign="middle">
+
+<img
+src="https://i.pinimg.com/originals/be/53/fc/be53fc5350400539c44b3bc7c2552fe9.gif"
+alt="Animated AI illustration"
+width="300"
+/>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -30,46 +48,26 @@
 
 <td width="62%" valign="top">
 
-<h2>🚀 About Me</h2>
+## 🚀 About Me
 
-<ul>
-<li>🎓 <b>B.Tech Computer Science & Engineering</b> student at Lovely Professional University</li>
-<li>🤖 <b>AI/ML Developer</b> focused on practical machine learning applications</li>
-<li>🌐 <b>Full-Stack Web Developer</b> building responsive, deployed web applications</li>
-<li>🔬 <b>AI Research Enthusiast</b> interested in emerging ML techniques, LLMs, and intelligent systems</li>
-<li>🐍 Comfortable with Python-based data science workflows and REST API integration</li>
-<li>☁️ Experience deploying applications with <b>Render</b> and <b>Netlify</b></li>
-<li>🏆 Oracle Certified in <b>Data Foundations</b> and <b>Cloud AI</b></li>
-<li>💡 Interested in solving real-world problems with research-driven machine learning</li>
-</ul>
-
-<br/>
-
-<h3>🧠 What I Work With</h3>
-
-<pre>
-AI / ML          → Machine Learning • NLP • Chatbots • LLMs
-Programming      → Python • C • C++ • Java • JavaScript
-Data Science     → Pandas • NumPy • Matplotlib • Seaborn
-Web Development  → HTML5 • CSS3 • REST APIs
-Database         → PostgreSQL • Firebase
-Deployment       → Render • Netlify
-Tools            → Git • GitHub • VS Code • Jupyter • Colab
-</pre>
+- 🎓 **B.Tech Computer Science & Engineering** student at Lovely Professional University
+- 🤖 **AI/ML Developer** focused on practical machine learning applications
+- 🌐 **Full-Stack Web Developer** building responsive, deployed web applications
+- 🔬 **AI Research Enthusiast** interested in emerging ML techniques, LLMs, and intelligent systems
+- 🐍 Comfortable with Python-based data science workflows and REST API integration
+- ☁️ Experience deploying applications with **Render** and **Netlify**
+- 🏆 Oracle Certified in **Data Foundations** and **Cloud AI**
+- 💡 Interested in solving real-world problems with research-driven machine learning
 
 </td>
 
 <td width="38%" align="center" valign="middle">
-
-<br/>
 
 <img
 src="https://usagif.com/wp-content/uploads/gify/39-anime-dance-girl-usagif.gif"
 alt="Animated AI illustration"
 width="100%"
 />
-
-<br/><br/>
 
 </td>
 
@@ -78,29 +76,44 @@ width="100%"
 
 ---
 
-<h2>🛠️ Tech Stack</h2>
+## 🛠️ Tech Stack
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,git,github,firebase,postgresql,vscode&perline=6" alt="Tech stack"/>
+<img
+src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,git,github,firebase,postgresql,vscode&perline=6"
+alt="Tech stack"
+/>
 
 </p>
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/Machine%20Learning-Model%20Development-7C3AED?style=for-the-badge" alt="Machine Learning"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Data%20Science-Pandas%20%7C%20NumPy-2563EB?style=for-the-badge" alt="Data Science"/>
-&nbsp;
-<img src="https://img.shields.io/badge/NLP-Chatbots-DB2777?style=for-the-badge" alt="NLP"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Deployment-Render%20%7C%20Netlify-059669?style=for-the-badge" alt="Deployment"/>
+<img
+src="https://img.shields.io/badge/Machine%20Learning-Model%20Development-7C3AED?style=for-the-badge"
+alt="Machine Learning"
+/>
+
+<img
+src="https://img.shields.io/badge/Data%20Science-Pandas%20%7C%20NumPy-2563EB?style=for-the-badge"
+alt="Data Science"
+/>
+
+<img
+src="https://img.shields.io/badge/NLP-Chatbots-DB2777?style=for-the-badge"
+alt="NLP"
+/>
+
+<img
+src="https://img.shields.io/badge/Deployment-Render%20%7C%20Netlify-059669?style=for-the-badge"
+alt="Deployment"
+/>
 
 </p>
 
 ---
 
-<h2>💻 Programming & Tools</h2>
+## 💻 Programming & Tools
 
 ```text
 Languages       → Python • C • C++ • Java • JavaScript
