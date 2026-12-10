@@ -10,7 +10,7 @@
 </p>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=AI%2FML+Developer+%E2%80%A2+Full-Stack+Engineer;Founder+%26+Developer+of+Code+Champ+(code-champ.in);B.Tech+CSE+%40+Lovely+Professional+University;Building+Intelligent+Systems+%26+Real-World+Products" alt="Animated typing tagline: AI/ML Developer, Full-Stack Engineer, Founder and Developer of Code Champ, B.Tech CSE at Lovely Professional University" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI%2FML+Developer+%E2%80%A2+Full-Stack+Engineer;Founder+%26+Developer+of+Code+Champ;B.Tech+CSE+%40+Lovely+Professional+University;Building+Intelligent+Systems+%26+Real-World+Products" alt="Animated typing tagline: AI/ML Developer, Full-Stack Engineer, Founder and Developer of Code Champ, B.Tech CSE at Lovely Professional University" />
 </a>
 
 <br/>
@@ -32,13 +32,13 @@
 <br/><br/>
 
 <a href="https://code-champ.in">
-  <img src="https://img.shields.io/badge/Code_Champ-Live_Platform-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ live platform" />
+  <img src="https://img.shields.io/badge/Code_Champ-Live-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ live platform" />
 </a>
 <a href="https://www.linkedin.com/in/krishan-kumar-b6b199339/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-4169FF?style=for-the-badge" alt="LinkedIn profile" />
 </a>
 <a href="mailto:kk1526385@gmail.com">
-  <img src="https://img.shields.io/badge/Email-kk1526385%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Krishan Kumar" />
+  <img src="https://img.shields.io/badge/Email-Contact_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Krishan Kumar" />
 </a>
 <a href="https://github.com/krishan9059">
   <img src="https://img.shields.io/badge/GitHub-krishan9059-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
@@ -292,19 +292,23 @@ I am actively open to all relevant opportunities worldwide, without geographical
 <div align="center">
 
 <a href="https://code-champ.in">
-  <img src="https://img.shields.io/badge/Code_Champ-Live_Platform-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ website" />
+  <img src="https://img.shields.io/badge/Code_Champ-Live-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ website" />
 </a>
 <a href="https://www.linkedin.com/in/krishan-kumar-b6b199339/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-4169FF?style=for-the-badge" alt="Connect on LinkedIn" />
 </a>
 <a href="mailto:kk1526385@gmail.com">
-  <img src="https://img.shields.io/badge/Email-kk1526385%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" />
+  <img src="https://img.shields.io/badge/Email-Contact_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" />
 </a>
 <a href="https://github.com/krishan9059">
   <img src="https://img.shields.io/badge/GitHub-krishan9059-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
 
 <br/><br/>
+
+[Code Champ](https://code-champ.in) · [LinkedIn](https://www.linkedin.com/in/krishan-kumar-b6b199339/) · [kk1526385@gmail.com](mailto:kk1526385@gmail.com) · [GitHub](https://github.com/krishan9059)
+
+<br/>
 
 **Curiosity drives innovation. Code makes it real.**
 
