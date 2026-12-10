@@ -1,54 +1,9 @@
-<div align="center">
+<img src="assets/krishan-profile.jpg" width="100%" alt="Krishan Kumar, AI/ML developer and full-stack engineer. Founder of Code Champ and B.Tech computer science student at Lovely Professional University. Open to internships and research." />
 
-<img src="assets/hero.png" width="100%" alt="Krishan Kumar — AI/ML Developer and Full-Stack Engineer hero banner with portrait" />
+**[Try Code Champ](https://code-champ.in)** · [LinkedIn](https://www.linkedin.com/in/krishan-kumar-b6b199339/) · [Email me](mailto:kk1526385@gmail.com)
 
-<h1>KRISHAN KUMAR</h1>
-
-<p>
-  <strong>AI/ML Developer • Full-Stack Engineer</strong><br/>
-  Building intelligent systems and real-world software products.
-</p>
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI%2FML+Developer+%E2%80%A2+Full-Stack+Engineer;Founder+%26+Developer+of+Code+Champ;B.Tech+CSE+%40+Lovely+Professional+University;Building+Intelligent+Systems+%26+Real-World+Products" alt="Animated typing tagline: AI/ML Developer, Full-Stack Engineer, Founder and Developer of Code Champ, B.Tech CSE at Lovely Professional University" />
-</a>
-
-<br/>
-
-<a href="#open-to-opportunities">
-  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-10B981?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to Opportunities indicator" />
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=krishan9059&style=for-the-badge&color=4169FF&label=PROFILE+VIEWS" alt="Profile view counter" />
-&nbsp;
-<a href="https://github.com/krishan9059?tab=followers">
-  <img src="https://img.shields.io/github/followers/krishan9059?style=for-the-badge&color=8B5CF6&label=FOLLOWERS&logo=github&logoColor=white" alt="GitHub followers count" />
-</a>
-&nbsp;
-<a href="https://github.com/krishan9059?tab=repositories">
-  <img src="https://img.shields.io/github/stars/krishan9059?affiliations=OWNER&style=for-the-badge&color=FF7849&label=STARS&logo=github&logoColor=white" alt="GitHub repository stars count" />
-</a>
-
-<br/><br/>
-
-<a href="https://code-champ.in">
-  <img src="https://img.shields.io/badge/Code_Champ-Live-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ live platform" />
-</a>
-<a href="https://www.linkedin.com/in/krishan-kumar-b6b199339/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-4169FF?style=for-the-badge" alt="LinkedIn profile" />
-</a>
-<a href="mailto:kk1526385@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Krishan Kumar" />
-</a>
-<a href="https://github.com/krishan9059">
-  <img src="https://img.shields.io/badge/GitHub-krishan9059-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
-
-</div>
-
----
-
-## About Me
+<details>
+<summary>About my work, skills and research interests</summary>
 
 <table>
   <tr>
@@ -242,8 +197,9 @@ I am a **B.Tech Computer Science and Engineering** student at **Lovely Professio
 
 ---
 
-## Dynamic GitHub Analytics
+</details>
 
+## Dynamic GitHub Analytics
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -269,47 +225,4 @@ I am a **B.Tech Computer Science and Engineering** student at **Lovely Professio
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishan9059/krishan9059/output/github-snake.svg" />
     <img src="https://raw.githubusercontent.com/krishan9059/krishan9059/output/github-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake for krishan9059" />
   </picture>
-</div>
-
----
-
-## Open to Opportunities
-
-I am actively open to all relevant opportunities worldwide, without geographical restrictions:
-
-- **AI / ML Roles** — Applied machine learning, LLM systems, RAG pipelines, and intelligent automation
-- **Software Engineering Roles** — Scalable backend systems, APIs, and production software engineering
-- **Full-Stack Development** — End-to-end web products with modern frontend and database architectures
-- **Internships** — Engineering, AI/ML, and product-focused internship opportunities
-- **Research Opportunities** — Applied AI, LLM, computer vision, and agentic systems exploration
-- **Freelance Projects** — Custom AI integrations and full-stack web applications
-- **Technical Collaborations** — Open-source initiatives, hackathons, and developer tools
-
----
-
-## Let's Connect
-
-<div align="center">
-
-<a href="https://code-champ.in">
-  <img src="https://img.shields.io/badge/Code_Champ-Live-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ website" />
-</a>
-<a href="https://www.linkedin.com/in/krishan-kumar-b6b199339/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-4169FF?style=for-the-badge" alt="Connect on LinkedIn" />
-</a>
-<a href="mailto:kk1526385@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" />
-</a>
-<a href="https://github.com/krishan9059">
-  <img src="https://img.shields.io/badge/GitHub-krishan9059-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
-
-<br/><br/>
-
-[Code Champ](https://code-champ.in) · [LinkedIn](https://www.linkedin.com/in/krishan-kumar-b6b199339/) · [kk1526385@gmail.com](mailto:kk1526385@gmail.com) · [GitHub](https://github.com/krishan9059)
-
-<br/>
-
-**Curiosity drives innovation. Code makes it real.**
-
 </div>
