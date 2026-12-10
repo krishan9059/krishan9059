@@ -32,19 +32,16 @@
 <br/><br/>
 
 <a href="https://code-champ.in">
-  <img src="https://img.shields.io/badge/Code_Champ-code--champ.in-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ live platform" />
+  <img src="https://img.shields.io/badge/Code_Champ-Live_Platform-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ live platform" />
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/krishan-kumar-b6b199339/">
-  <img src="https://img.shields.io/badge/LinkedIn-Krishan_Kumar-4169FF?style=for-the-badge" alt="LinkedIn profile" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-4169FF?style=for-the-badge" alt="LinkedIn profile" />
 </a>
-&nbsp;
 <a href="mailto:kk1526385@gmail.com">
   <img src="https://img.shields.io/badge/Email-kk1526385%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Krishan Kumar" />
 </a>
-&nbsp;
 <a href="https://github.com/krishan9059">
-  <img src="https://img.shields.io/badge/GitHub-%40krishan9059-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  <img src="https://img.shields.io/badge/GitHub-krishan9059-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
 
 </div>
@@ -105,6 +102,7 @@ I am a **B.Tech Computer Science and Engineering** student at **Lovely Professio
   <img src="https://img.shields.io/badge/Vite-0F1629?style=for-the-badge&logo=vite&logoColor=8B5CF6" alt="Vite" />
   <img src="https://img.shields.io/badge/JavaScript-0F1629?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Supabase-0F1629?style=for-the-badge&logo=supabase&logoColor=34D399" alt="Supabase" />
+  <br/>
   <img src="https://img.shields.io/badge/PostgreSQL-0F1629?style=for-the-badge&logo=postgresql&logoColor=4169FF" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Vercel-0F1629?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Vercel" />
   <img src="https://img.shields.io/badge/Gemini_API-0F1629?style=for-the-badge&logo=googlegemini&logoColor=38BDF8" alt="Gemini API" />
@@ -294,17 +292,14 @@ I am actively open to all relevant opportunities worldwide, without geographical
 <div align="center">
 
 <a href="https://code-champ.in">
-  <img src="https://img.shields.io/badge/Code_Champ-https%3A%2F%2Fcode--champ.in-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ website" />
+  <img src="https://img.shields.io/badge/Code_Champ-Live_Platform-FF7849?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Champ website" />
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/krishan-kumar-b6b199339/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-4169FF?style=for-the-badge" alt="Connect on LinkedIn" />
 </a>
-&nbsp;
 <a href="mailto:kk1526385@gmail.com">
   <img src="https://img.shields.io/badge/Email-kk1526385%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" />
 </a>
-&nbsp;
 <a href="https://github.com/krishan9059">
   <img src="https://img.shields.io/badge/GitHub-krishan9059-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
