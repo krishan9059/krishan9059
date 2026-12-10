@@ -1,0 +1,39 @@
+name: Contribution Snake & Analytics
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate animated contribution snake (light & dark themes)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=%23FF7849&color_dots=%23E2E8F0,%2393C5FD,%234169FF,%238B5CF6,%230284C7
+            dist/github-snake-dark.svg?color_snake=%23FF7849&color_dots=%23101827,%231E3A8A,%234169FF,%238B5CF6,%2338BDF8
+
+      - name: Generate real-data GitHub analytics cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUTPUT_DIR: dist
+        run: python3 .github/scripts/update_analytics.py
+
+      - name: Publish generated assets to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: ./dist
+          force_orphan: true

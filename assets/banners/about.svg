@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B16"/>
+      <stop offset="55%" stop-color="#0E152E"/>
+      <stop offset="100%" stop-color="#13112B"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#4169FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="divLine" x1="26" y1="0" x2="574" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#4169FF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#4169FF" stop-opacity="0.05"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#4169FF" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.88); }
+    }
+    @keyframes shimmer {
+      0% { stroke-dashoffset: 160; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s ease-in-out infinite; }
+    .shimmer-line { stroke-dasharray: 80 80; animation: shimmer 4s linear infinite; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="597" height="247" rx="18" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="597" height="247" rx="18" fill="url(#dots)"/>
+  <rect x="1.5" y="1.5" width="597" height="247" rx="18" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="597" height="247" rx="18" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Icon Box -->
+  <rect x="26" y="22" width="46" height="46" rx="12" fill="#131B36" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.5"/>
+  <path d="M40 38L34 45L40 52M58 38L64 45L58 52M52 36L46 54" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="86" y="37" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#38BDF8">01 // B.TECH CSE • LPU</text>
+  <text x="86" y="62" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">About Me</text>
+  <rect x="494.8" y="22" width="79.2" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1"/><text x="534.4" y="38" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" fill="#38BDF8">ENGINEER</text>
+
+  <!-- Divider -->
+  <path d="M26 83H574" stroke="url(#divLine)" stroke-width="1.5"/>
+  <path class="shimmer-line" d="M26 83H574" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Body -->
+  
+    <g font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">
+      <circle cx="32" cy="108" r="3.5" fill="#38BDF8"/>
+      <text x="45" y="113"><tspan fill="#F8FAFC" font-weight="600">B.Tech Computer Science &amp; Engineering</tspan> at Lovely Professional University</text>
+      <circle cx="32" cy="134" r="3.5" fill="#4169FF"/>
+      <text x="45" y="139"><tspan fill="#F8FAFC" font-weight="600">Founder &amp; Developer</tspan> of Code Champ (AI-First Coding Platform)</text>
+      <circle cx="32" cy="160" r="3.5" fill="#8B5CF6"/>
+      <text x="45" y="165"><tspan fill="#F8FAFC" font-weight="600">AI/ML Developer</tspan>, Full-Stack Engineer &amp; AI Research Enthusiast</text>
+      <circle cx="32" cy="186" r="3.5" fill="#FF7849"/>
+      <text x="45" y="191"><tspan fill="#F8FAFC" font-weight="600">Oracle-Certified Developer</tspan> in Data Foundations &amp; Cloud AI</text>
+    </g>
+    
+
+  <!-- Bottom Pills -->
+  <rect x="26.0" y="206" width="120.8" height="24" rx="12" fill="#111936" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/><text x="86.4" y="222" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="600" fill="#F8FAFC">LPU B.Tech CSE</text><rect x="154.8" y="206" width="84.8" height="24" rx="12" fill="#111936" stroke="#4169FF" stroke-opacity="0.55" stroke-width="1"/><text x="197.2" y="222" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="600" fill="#F8FAFC">AI/ML Dev</text><rect x="247.60000000000002" y="206" width="92.0" height="24" rx="12" fill="#111936" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1"/><text x="293.6" y="222" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="600" fill="#F8FAFC">Full-Stack</text><rect x="347.6" y="206" width="135.2" height="24" rx="12" fill="#111936" stroke="#FF7849" stroke-opacity="0.55" stroke-width="1"/><text x="415.2" y="222" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="600" fill="#F8FAFC">Oracle Certified</text>
+</svg>

@@ -1,5 +1,0 @@
-1. Open https://github.com/krishan9059/krishan9059 (create a public repository named krishan9059 if it does not exist).
-2. Copy README.md, assets/ and .github/ from this folder into the repository root. Preserve paths. Commit changes.
-3. For the optional contribution animation, go to Actions > Contribution snake > Run workflow. After it succeeds, uncomment the image line in README.md. Repository settings may need to allow Actions and write permissions.
-4. Add your actual LinkedIn, email, CV and Oracle verification links when available; none were invented here. You can also add a real Code Champ screenshot.
-Notes: hero incorporates the portrait treatment from the approved generated design; it is not a standalone transparent portrait. External statistics and workflow were not live-tested. GitHub sanitizes arbitrary HTML/CSS, so the visual cards are local SVG assets and the README uses supported Markdown/HTML. No repository was changed by this package.
