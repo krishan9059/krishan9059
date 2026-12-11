@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B16"/>
+      <stop offset="50%" stop-color="#0E152E"/>
+      <stop offset="100%" stop-color="#13102A"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#4169FF"/>
+      <stop offset="100%" stop-color="#FF7849"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#4169FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="ringGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4169FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4169FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="209" rx="18" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
+
+  <!-- Left Column: Total Contributions -->
+  <text x="200" y="54" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#38BDF8">TOTAL CONTRIBUTIONS</text>
+  <text x="200" y="114" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC">127</text>
+  <text x="200" y="150" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Nov 08, 2024 – Dec 11, 2026</text>
+
+  <!-- Vertical Dividers -->
+  <path d="M400 32V168" stroke="#4169FF" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M800 32V168" stroke="#4169FF" stroke-opacity="0.3" stroke-width="1.5"/>
+
+  <!-- Center Column: Current Streak Ring -->
+  <circle cx="600" cy="96" r="68" fill="url(#ringGlow)"/>
+  <circle cx="600" cy="92" r="46" fill="#0B1124" stroke="url(#ringGrad)" stroke-width="4"/>
+  <!-- Flame Badge -->
+  <circle cx="600" cy="46" r="14" fill="#090B16"/>
+  <path d="M600 35C600 35 607 41.5 607 47C607 50.8 603.9 54 600 54C596.1 54 593 50.8 593 47C593 44.3 594.6 41.6 596.2 40C596.2 42 597.4 43 598.5 43C598.5 40 600 35 600 35Z" fill="#FF7849"/>
+  <text x="600" y="102" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#F8FAFC">20</text>
+  <text x="600" y="121" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" fill="#38BDF8">DAYS</text>
+  <text x="600" y="156" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Current Streak</text>
+  <text x="600" y="177" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11.5" fill="#94A3B8">Nov 22, 2026 – Dec 11, 2026</text>
+
+  <!-- Right Column: Longest Streak -->
+  <text x="1000" y="54" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FF7849">LONGEST STREAK</text>
+  <text x="1000" y="114" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC">20d</text>
+  <text x="1000" y="150" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Nov 22, 2026 – Dec 11, 2026</text>
+  <text x="1168" y="180" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', monospace" font-size="10" fill="#64748B">Synced 2026-12-11 UTC</text>
+</svg>
